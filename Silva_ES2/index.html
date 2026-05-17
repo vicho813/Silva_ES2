@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Evaluacion N°2 PT2</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>Validadores De JavaScript</h1>
+
+        <div class="seccion">
+            <h2>1. Validar que todo tenga datos</h2>
+            <form id="formRequeridos">
+                <label>Caja de Texto 1:</label>
+                <input type="text" id="txt1"><br><br>
+
+                <label>Caja de Texto 2:</label>
+                <input type="text" id="txt2"><br><br>
+
+                <label>Checks obligatorios:</label><br>
+                <input type="checkbox" id="chk1"> <label for="chk1">Aceptar términos</label><br>
+                <input type="checkbox" id="chk2"> <label for="chk2">Confirmar lectura</label><br><br>
+
+                <label>Selecciona una opción:</label>
+                <select id="selOpcion">
+                    <option value="">-- Selecciona --</option>
+                    <option value="Chile">Chile</option>
+                    <option value="Otro">Otro país</option>
+                </select><br><br>
+
+                <button type="button" onclick="validarFormulario1()">Ejecutar Accion</button>
+            </form>
+        </div>
+
+        <div class="seccion">
+            <h2>2. Control de Fechas (Inicio y Cierre)</h2>
+            <form id="formFechas">
+                <label>Fecha de Inicio:</label>
+                <input type="date" id="fechaInicio"><br><br>
+
+                <label>Fecha de Cierre:</label>
+                <input type="date" id="fechaCierre"><br><br>
+
+                <button type="button" onclick="verificarFechas()">Verificar Fechas</button>
+            </form>
+        </div>
+
+        <div class="seccion">
+            <h2>3. Modificar propiedades CSS</h2>
+            <button type="button" onclick="cambiarEstilosCSS()">¡Cambiar diseño de la caja!</button>
+            <br><br>
+            <div id="miCaja">Caja Objetivo</div>
+        </div>
+    </div>
+
+    <div id="miModalPersonalizado" class="modal-oculto">
+        <div class="modal-contenido">
+            <h3>¡Éxito!</h3>
+            <p id="mensajeModal">Todos los campos estan correctos.</p>
+            <button type="button" onclick="cerrarModal()">Cerrar Ventana</button>
+        </div>
+    </div>
+
+    <script src="js/validaciones.js"></script>
+</body>
+</html>

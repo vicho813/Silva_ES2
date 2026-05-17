@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    padding: 20px;
+}
+.contenedor {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+.seccion {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+
+#miCaja {
+    width: 150px;
+    height: 150px;
+    background-color: blue;
+    color: white;
+    text-align: center;
+    line-height: 150px;
+    font-weight: bold;
+}
+
+.modal-oculto {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); 
+}
+.modal-contenido {
+    background: white;
+    background: white;
+    width: 300px;
+    margin: 15% auto;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+}
